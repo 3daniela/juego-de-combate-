@@ -1,0 +1,96 @@
+package juegodecombate;
+
+public class Juego {
+
+    // Atributos
+    private int idJugador;
+    private String nombreJugador;
+    private String numeroDePartida;
+    private String generacionDePartida;
+    private boolean generacionDeCombate;
+
+    // Constructor vacío
+    public Juego() {
+    }
+
+    // Método para registrar jugador
+    public void registrarJugador(int idJugador, String nombreJugador) {
+        this.idJugador = idJugador;
+        this.nombreJugador = nombreJugador;
+    }
+
+    // Getters y Setters
+    public int getIdJugador() {
+        return idJugador;
+    }
+
+    public void setIdJugador(int idJugador) {
+        this.idJugador = idJugador;
+    }
+
+    public String getNombreJugador() {
+        return nombreJugador;
+    }
+
+    public void setNombreJugador(String nombreJugador) {
+        this.nombreJugador = nombreJugador;
+    }
+
+    public String getNumeroDePartida() {
+        return numeroDePartida;
+    }
+
+    public void setNumeroDePartida(String numeroDePartida) {
+        this.numeroDePartida = numeroDePartida;
+    }
+
+    public String getGeneracionDePartida() {
+        return generacionDePartida;
+    }
+
+    public void setGeneracionDePartida(String generacionDePartida) {
+        this.generacionDePartida = generacionDePartida;
+    }
+
+    public boolean isGeneracionDeCombate() {
+        return generacionDeCombate;
+    }
+
+    public void setGeneracionDeCombate(boolean generacionDeCombate) {
+        this.generacionDeCombate = generacionDeCombate;
+    }
+
+    // toString
+    @Override
+    public String toString() {
+        return "Jugador: " + nombreJugador +
+                "\nID: " + idJugador +
+                "\nNúmero de partida: " + numeroDePartida +
+                "\nGeneración de partida: " + generacionDePartida +
+                "\nGeneración de combate: " + generacionDeCombate;
+    }
+}
+
+
+package juego;
+
+import juegodecombate.Juego;
+
+public class PrincipalDelJugador {
+
+    public static void main(String[] args) {
+
+        // Crear objeto Juego
+        Juego jugador = new Juego();
+
+        // Registrar datos del jugador
+        jugador.registrarJugador(1, "Juan Perez");
+        jugador.setNumeroDePartida("P-001");
+        jugador.setGeneracionDePartida("Generación 1");
+        jugador.setGeneracionDeCombate(true);
+
+        // Mostrar información
+        System.out.println(jugador);
+
+    }
+}
